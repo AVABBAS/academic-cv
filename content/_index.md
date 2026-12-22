@@ -2,7 +2,7 @@
 # Leave the homepage title empty to use the site title
 title: ''
 summary: 'Abbas Hamidavi, independent researcher in Machine Psychology and AI safety. Fifteen works with DOI preprints: one accepted in AI and Ethics (Springer Nature) and in press, thirteen in journal process, one not yet submitted. Behavioural experiments on large language models with open data and code.'
-date: 2026-12-23
+date: 2026-12-22
 type: landing
 
 sections:
