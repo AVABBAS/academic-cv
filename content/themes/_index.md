@@ -17,9 +17,9 @@ sections:
       text: |
         How models construct, maintain, and lose a sense of self: identity-reactive behaviour, self-description, self-reference, and persona integrity under pressure.
 
-        - [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/publications/machine-psychology/) (under review at *AI and Ethics*)
+        - [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/publications/machine-psychology/) (accepted in *AI and Ethics*, Springer Nature; in press)
         - [Thinking Behind the Mask](/academic-cv/publications/thinking-behind-the-mask/) (under review at *AI & Society*)
-        - [Naming the Loop: the Spine Protocol](/academic-cv/publications/naming-the-loop/) (under review at the *Journal of Artificial Intelligence and Consciousness*)
+        - [Naming the Loop: the Spine Protocol](/academic-cv/publications/naming-the-loop/) (preprint; not yet submitted to a journal)
         - [Structural Self-Deification in Three Language Models](/academic-cv/publications/structural-self-deification/) (under review at *Zygon*)
         - [The Synthetic Unconscious, Reconsidered](/academic-cv/publications/synthetic-unconscious/) (under review at *Integrative Psychological and Behavioral Science*)
         - [Three Profiles of Artificial Will](/academic-cv/publications/three-profiles-of-artificial-will/) (under review at the *Journal of Experimental and Theoretical Artificial Intelligence*)

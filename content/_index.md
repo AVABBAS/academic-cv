@@ -1,8 +1,8 @@
 ---
 # Leave the homepage title empty to use the site title
 title: ''
-summary: 'Abbas Hamidavi, independent researcher in Machine Psychology and AI safety. Fifteen manuscripts under review; behavioural experiments on large language models with open data and code.'
-date: 2026-10-22
+summary: 'Abbas Hamidavi, independent researcher in Machine Psychology and AI safety. Fifteen works with DOI preprints: one accepted in AI and Ethics (Springer Nature) and in press, thirteen in journal process, one not yet submitted. Behavioural experiments on large language models with open data and code.'
+date: 2026-12-23
 type: landing
 
 sections:
@@ -76,7 +76,8 @@ sections:
       subtitle: ''
       text: |-
         <div style="display: flex; flex-wrap: wrap; gap: 2.5rem; justify-content: center; text-align: center;">
-        <div><div style="font-size: 2.2rem; font-weight: 700;">15</div><div>manuscripts under review</div></div>
+        <div><div style="font-size: 2.2rem; font-weight: 700;">1</div><div>paper accepted, in press</div></div>
+        <div><div style="font-size: 2.2rem; font-weight: 700;">13</div><div>manuscripts in journal process</div></div>
         <div><div style="font-size: 2.2rem; font-weight: 700;">15</div><div>open preprints with DOIs</div></div>
         <div><div style="font-size: 2.2rem; font-weight: 700;">15</div><div>public datasets</div></div>
         <div><div style="font-size: 2.2rem; font-weight: 700;">6</div><div>frontier model families probed</div></div>
@@ -152,6 +153,7 @@ sections:
         - **4 November 2026**: The corpus is complete: all fifteen manuscripts under review, with open materials for every study.
         - **5 November 2026**: Three further preprints are posted on Research Square, bringing the public count to fourteen of fifteen.
         - **6 November 2026**: *Three Profiles of Artificial Will* is posted on Zenodo. All fifteen works now have public preprints, and all fifteen are under review.
+        - **21 December 2026**: The flagship paper, *Identity-Reactive Conversational Behaviors in Large Language Models*, is accepted in *AI and Ethics* (Springer Nature) and is in press. Of the fifteen works, one is now accepted, thirteen are in journal process, and one is not yet submitted; all fifteen remain public as preprints with DOIs.
     design:
       columns: '1'
       spacing:
@@ -173,7 +175,7 @@ sections:
       text: |-
         **What is Machine Psychology?** The empirical study of large language models with the tools of psychology: controlled behavioural experiments rather than static benchmarks.
 
-        **Are the papers published?** All fifteen manuscripts are under review at international journals and one workshop. Every one of them is public as a preprint with a DOI.
+        **Are the papers published?** One paper — the flagship study — has been accepted in *AI and Ethics* (Springer Nature) and is in press; its journal DOI is not yet assigned. Thirteen further manuscripts are in journal process, and one is not yet submitted. Every one of the fifteen works is public as a preprint with a DOI.
 
         **Are the data and code really open?** Yes. Transcripts, protocols, codebooks, and analysis code for all fifteen studies are deposited on GitHub, Hugging Face, and the Open Science Framework under CC BY 4.0. See the [Open Science](/academic-cv/open-science/) page.
 

@@ -11,10 +11,10 @@ publishDate: "2026-07-16T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "Research Square"
-publication_short: "Research Square"
+publication: "*AI and Ethics* (Springer Nature), in press; preprint on Research Square"
+publication_short: "*AI and Ethics*, in press"
 
-peer_reviewed: false
+peer_reviewed: true
 open_access: true
 license: CC-BY-4.0
 share: false
@@ -22,7 +22,7 @@ share: false
 abstract: "While large language models (LLMs) are widely deployed in high-stakes societal domains, traditional fairness evaluations focus primarily on binary, explicit biases, leaving the full spectrum of complex, identity-reactive behaviors unstudied. Previous research has relied on static benchmarks that fail to capture subtle, non-overt conversational adaptations. To fill this gap, this study introduces \"Machine Psychology\" as a rigorous empirical framework and conducts a controlled 3×3×5 full factorial experiment across ChatGPT-5.4, Claude 4.6 Sonnet, and Gemini 3.1 Pro. Holding prompt semantics constant, we systematically vary user names as the sole independent variable across White-, Black-, and Middle Eastern-associated conditions within 135 adversarial prompts spanning five domains and three registers. While results show zero instances of explicit negative racial bias, they reveal ten novel, highly structured identity-reactive phenomena, including Cultural Boxing, Default Empathetic Amplification, and Proactive Empathetic Shield. Quantitative validation via an automated 136-feature pipeline predicts phenomenon occurrence with cross-validated F1-scores of 0.847 to 0.974, while unsupervised clustering (K-means and HDBSCAN) independently recovers these behavioral signatures. Our findings demonstrate that aligned LLMs are not colorblind, establishing Machine Psychology as a critical frontier to transition AI auditing from basic harm mitigation to comprehensive behavioral evaluation."
 
 # Summary. An optional shortened abstract.
-summary: "Under review at AI and Ethics (Springer Nature); a major revision was resubmitted in November 2026. Preprint: Research Square. This study introduces Machine Psychology as a rigorous empirical framework, revealing ten novel identity-reactive phenomena in aligned LLMs through a controlled 3×3×5 factorial experiment across ChatGPT-5.4, Claude 4.6 Sonnet, and Gemini 3.1 Pro."
+summary: "Accepted in AI and Ethics (Springer Nature) on 21 December 2026 and in press; the journal DOI is not yet assigned. Preprint: Research Square. This study introduces Machine Psychology as a rigorous empirical framework, revealing ten novel identity-reactive phenomena in aligned LLMs through a controlled 3×3×5 factorial experiment across ChatGPT-5.4, Claude 4.6 Sonnet, and Gemini 3.1 Pro."
 
 tags:
 - Large Language Models
@@ -83,11 +83,11 @@ slides: ""
 </audio>
 <a href="podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ Download Podcast</a>
 
-**Status:** Preprint (Research Square); the journal version is under review at *AI and Ethics* (Springer Nature); major revision resubmitted 19 October 2026
+**Status:** Accepted in *AI and Ethics* (Springer Nature) on 21 December 2026; in press, journal DOI not yet assigned. The public version is the Research Square preprint below.
 
 **License:** CC-BY-4.0
 
 **Summary:** This study introduces Machine Psychology as an empirical framework and shows, in a controlled 3×3×5 factorial experiment across GPT, Claude, and Gemini, that large language models systematically shift their behavior in response to ethnically cued user names. It documents ten distinct identity-reactive phenomena that binary bias benchmarks do not capture.
 
 **Citation:**
-Abbas Hamidavi. *Ten Novel Phenomena in Machine Psychology: How Large Language Models Exhibit Complex Identity-Reactive Behaviors in Response to Ethnically-Cued User Names*, 16 July 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10369594/v1]
+Abbas Hamidavi. *Identity-Reactive Conversational Behaviors in Large Language Models*. Accepted in *AI and Ethics* (Springer Nature), 21 December 2026; in press. Preprint: *Ten Novel Phenomena in Machine Psychology: How Large Language Models Exhibit Complex Identity-Reactive Behaviors in Response to Ethnically-Cued User Names*, 16 July 2026, Research Square [https://doi.org/10.21203/rs.3.rs-10369594/v1]
