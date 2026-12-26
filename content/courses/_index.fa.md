@@ -2,7 +2,6 @@
 title: "And We Will Dance One Day"
 summary: "خاطرات عباس حمیداوی: کودکی‌ای آمیخته با طلاق، جنگ و رها شدن از سوی پدر، و راه دراز بازگشت. کتاب به فارسی نوشته و به انگلیسی ترجمه شده و اکنون در دست ناشران است."
 type: landing
-url: /fa/book/
 
 sections:
   - block: markdown

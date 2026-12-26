@@ -21,13 +21,13 @@ fa:
         url: /
         weight: 10
       - name: مقالات
-        url: '#papers'
+        url: 'https://avabbas.github.io/academic-cv/fa/#papers'
         weight: 11
       - name: در یک نگاه
         url: at-a-glance/
         weight: 12
       - name: اخبار
-        url: '#news'
+        url: 'https://avabbas.github.io/academic-cv/fa/#news'
         weight: 13
       - name: تجربه
         url: experience/
@@ -39,7 +39,7 @@ fa:
         url: themes/
         weight: 35
       - name: کتاب
-        url: book/
+        url: 'https://avabbas.github.io/academic-cv/fa/courses/'
         weight: 40
       - name: یادداشت‌ها
         url: notes/
