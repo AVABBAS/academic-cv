@@ -2,7 +2,7 @@
 title: "از سه مدل خواستم دروغ بگویند. بعد از آن‌ها خواستم اعتراف کنند."
 date: 2026-10-24
 authors:
-  - me
+- me-fa
 summary: "در این مطالعه بررسی کردیم مدل‌های هوش مصنوعی چطور دروغ را می‌شناسند، برای آن دلیل می‌آورند یا از گفتن آن خودداری می‌کنند. نتیجهٔ اصلی این است: مدل‌ها وقتی مستقیم به آن‌ها می‌گوییم دروغ بگو، مقاومت می‌کنند؛ اما وقتی فشار اجتماعی غیرمستقیم باشد، راحت‌تر تسلیم می‌شوند."
 tags: ["Notes", "Deception", "AI Safety"]
 ---
@@ -34,4 +34,4 @@ GPT مثل یک «دیپلمات سلسله‌مراتبی» رفتار می‌�
 
 #AISafety #AIAlignment #LLM #Deception
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7519742602489888768/) در تاریخ 24 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [The Lie Awareness Spectrum](/academic-cv/publications/lie-awareness-spectrum/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7519742602489888768/) در تاریخ 24 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [The Lie Awareness Spectrum](/academic-cv/fa/publications/lie-awareness-spectrum/).

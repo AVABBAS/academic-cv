@@ -2,7 +2,7 @@
 title: "علم باز کامل شد: پانزده مخزن، پانزده مجموعه‌داده، یک صفحهٔ معرفی"
 date: 2026-11-04
 authors:
-  - me
+- me-fa
 summary: "حالا هر مطالعهٔ برنامه یک خانهٔ عمومی کامل دارد: مخزن GitHub، مجموعه‌دادهٔ Hugging Face، چهار مجموعهٔ مرتب‌شده، یک صفحهٔ معرفی و دو پیش‌چاپ تازهٔ Zenodo."
 tags: ["News", "Open Science", "Machine Psychology"]
 image:

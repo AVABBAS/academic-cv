@@ -2,7 +2,7 @@
 title: "پخش پژوهش روان‌شناسی ماشین در LinkedIn"
 date: 2026-10-19
 authors:
-  - me
+- me-fa
 summary: "پروفایل پژوهشی LinkedIn خودم را به‌روز کردم و مجموعه‌ای کوتاه برای معرفی کار روان‌شناسی ماشین به مخاطب بیشتر شروع کردم."
 tags: ["News", "Machine Psychology"]
 image:

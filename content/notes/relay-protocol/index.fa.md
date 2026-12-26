@@ -2,7 +2,7 @@
 title: "آزمودن یک عامل آسان است؛ اتاقی پر از عامل‌ها نه"
 date: 2026-10-29
 authors:
-  - me
+- me-fa
 summary: "«پروتکل رله» (Relay Protocol) روش باز من برای بررسی همرنگی در سامانه‌های چندعاملی است. یک کار از چند عامل پشت سر هم می‌گذرد. بعد می‌بینیم عامل بعدی روی حرف خودش می‌ایستد یا چون بیشتر عامل‌ها یک چیز گفته‌اند، تسلیم می‌شود."
 tags: ["Notes", "Multi-Agent Systems", "Open Science"]
 ---
@@ -31,4 +31,4 @@ Relay یکی از پنج روش باز من برای بررسی فکر و رفت
 
 #AISafety #AIAgents #LLM #OpenScience
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7521623111310540800/) در تاریخ 29 October 2026 منتشر شد.
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7521623111310540800/) در تاریخ 29 اکتبر 2026 منتشر شد.

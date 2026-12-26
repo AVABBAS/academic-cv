@@ -2,7 +2,7 @@
 title: "درخواست دسترسی پژوهشی Google Antigravity"
 date: 2026-10-22
 authors:
-  - me
+- me-fa
 summary: "برای دسترسی پژوهشی Google Antigravity درخواست داده‌ام تا آزمایش‌های بزرگ روی مدل‌های زبانی را خودکار اجرا کنم."
 tags: ["News", "Open Science"]
 image:

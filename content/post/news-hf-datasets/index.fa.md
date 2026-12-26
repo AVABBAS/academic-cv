@@ -2,7 +2,7 @@
 title: "داده‌های روان‌شناسی ماشین حالا در Hugging Face عمومی است"
 date: 2026-10-21
 authors:
-  - me
+- me-fa
 summary: "هر هفت مجموعه‌دادهٔ اصلی پشت پیش‌چاپ‌های روان‌شناسی ماشین حالا در Hugging Face عمومی است، در کنار OSF، Mendeley Data و GitHub."
 tags: ["News", "Machine Psychology", "Open Science"]
 image:

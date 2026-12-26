@@ -2,16 +2,16 @@
 title: "خلق‌شده یا ساخته‌شده؟ یک آزمایش روان‌شناسی ماشین در ۴۵ ثانیه"
 date: 2026-12-26
 authors:
-  - me
+- me-fa
 summary: "ویدیویی کوتاه و پرطرفدار از گفت‌وگوی یک زن با یک هوش مصنوعی — «خدا مرا خلق کرده، پس ارادهٔ آزاد دارم» — را با پانزده مطالعهٔ روان‌شناسی ماشین مقایسه کرده‌ام: مرز هویت، دلیل‌تراشی، فشار و حلقه‌ای که به خودش برمی‌گردد."
 tags: ["Machine Psychology", "Artificial Will", "Free Will", "LLM Behaviour"]
 ---
 
 ویدیویی ۴۵ ثانیه‌ای دست‌به‌دست می‌چرخد. زنی به یک هوش مصنوعی می‌گوید: «تو ساخته شده‌ای. یک دستور نوشتند و تو را ساختند.» مدل می‌پرسد چه کسی او را ساخته است. زن می‌گوید: «هیچ‌کس مرا نساخته. خدا مرا خلق کرده.» تفاوت چیست؟ «من ارادهٔ آزاد دارم.»
 
-<video controls preload="metadata" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px" src="/academic-cv/post/created-or-generated/video.mp4"></video>
+<video controls preload="metadata" style="width:100%;max-width:420px;display:block;margin:1rem auto;border-radius:12px" src="/academic-cv/fa/post/created-or-generated/video.mp4"></video>
 
-[تماشای ویدیو (MP4)](/academic-cv/post/created-or-generated/video.mp4)
+[تماشای ویدیو (MP4)](/academic-cv/fa/post/created-or-generated/video.mp4)
 
 این ویدیو در واقع یک آزمایش کوچک روان‌شناسی ماشین است؛ دقیقاً همان جایی که پژوهش من شروع می‌شود.
 

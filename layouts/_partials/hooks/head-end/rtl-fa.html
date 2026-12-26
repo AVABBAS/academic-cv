@@ -7,6 +7,10 @@
   html[lang^="fa"] figcaption { text-align: right; }
   html[lang^="fa"] pre, html[lang^="fa"] code { direction: ltr; text-align: left; }
   html[lang^="fa"] a[href*="doi.org"], html[lang^="fa"] a[href*="orcid.org"] { direction: ltr; unicode-bidi: embed; }
+  html[lang^="fa"] ul, html[lang^="fa"] ol { padding-right: 1.4em; padding-left: 0; }
+  html[lang^="fa"] li::marker { direction: rtl; }
+  html[lang^="fa"] figure img { min-height: 120px; object-fit: cover; width: 100%; }
+  html[lang^="fa"] blockquote { border-right: 4px solid #cbd5e1; border-left: none; }
 </style>
 <script>
   if (document.documentElement.lang && document.documentElement.lang.indexOf('fa') === 0) {
@@ -48,7 +52,24 @@
       'Searching...': 'در حال جستجو…',
       'All Results': 'همهٔ نتایج',
       'Open Menu': 'باز کردن منو',
-      'Close Menu': 'بستن منو'
+      'Close Menu': 'بستن منو',
+
+      'Abbas Hamidavi': 'عباس حمیداوی',
+      'This work is licensed under CC BY NC ND 4.0': 'این اثر تحت مجوز CC BY NC ND 4.0 منتشر شده است',
+      'DATASET': 'داده‌ها', 'CODE': 'کد', 'PAPER': 'مقاله', 'POSTER': 'پوستر',
+      'SOURCE DOCUMENT': 'سند منبع', 'MENDELEY DATA': 'دادهٔ مندلی',
+      'Status': 'وضعیت', 'Open access': 'دسترسی آزاد', 'License': 'مجوز',
+      'Abstract': 'چکیده', 'Type': 'نوع اثر', 'Cite': 'رفرنس دادن',
+      'min read': 'دقیقه خواندن', 'زمان خواندن': 'دقیقه خواندن',
+      'February 2026': 'فوریهٔ ۲۰۲۶', 'February 2027': 'فوریهٔ ۲۰۲۷',
+      '2 December 2026': '۲ دسامبر ۲۰۲۶', '21 December 2026': '۲۱ دسامبر ۲۰۲۶',
+      'all-publications.bib': 'دانلود فهرست رفرنس‌ها (BibTeX)',
+      'January': 'ژانویه', 'February': 'فوریه', 'March': 'مارس', 'April': 'آوریل',
+      'June': 'ژوئن', 'July': 'ژوئیه', 'August': 'اوت', 'September': 'سپتامبر',
+      'October': 'اکتبر', 'November': 'نوامبر', 'December': 'دسامبر',
+      'under review': 'در حال بررسی', 'in press': 'در دست چاپ',
+      'preprint on': 'پیش‌چاپ در', 'not yet submitted': 'هنوز ارسال نشده',
+      'Zenodo preprint': 'پیش‌چاپ Zenodo',
     };
     function faFix() {
       var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -56,7 +77,13 @@
       while (walker.nextNode()) nodes.push(walker.currentNode);
       nodes.forEach(function (n) {
         var t = n.nodeValue.trim();
-        if (faMap.hasOwnProperty(t)) n.nodeValue = n.nodeValue.replace(t, faMap[t]);
+        if (faMap.hasOwnProperty(t)) { n.nodeValue = n.nodeValue.replace(t, faMap[t]); return; }
+        if (t.length < 220 && /[A-Za-z]/.test(t)) {
+          var v = n.nodeValue;
+          ['This work is licensed under CC BY NC ND 4.0','MENDELEY DATA','SOURCE DOCUMENT','all-publications.bib','February 2027','February 2026','21 December 2026','2 December 2026','under review','in press','preprint on','not yet submitted','Zenodo preprint','min read','DATASET','POSTER','PAPER','CODE'].forEach(function(k){ if (v.indexOf(k)!==-1) v=v.split(k).join(faMap[k]); });
+          v = v.replace(/(\d+)\s*زمان خواندن/g, '$1 دقیقه خواندن').replace(/^0 دقیقه خواندن$/, 'کمتر از یک دقیقه خواندن');
+          if (v !== n.nodeValue) n.nodeValue = v;
+        }
       });
       document.querySelectorAll('a[href]').forEach(function (a) {
         var h = a.getAttribute('href');

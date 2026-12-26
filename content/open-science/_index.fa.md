@@ -18,7 +18,7 @@ sections:
         - *Structural Self-Deification in Three Language Models*: [DOI 10.5281/zenodo.23955786](https://doi.org/10.5281/zenodo.23955786)
         - *Three Profiles of Artificial Will*: [DOI 10.5281/zenodo.24013229](https://doi.org/10.5281/zenodo.24013229)
 
-        پیوند پیش‌چاپ هر پانزده مقاله در صفحهٔ [مقاله‌ها](/academic-cv/publications/) آمده است.
+        پیوند پیش‌چاپ هر پانزده مقاله در صفحهٔ [مقاله‌ها](/academic-cv/fa/publications/) آمده است.
 
         ### داده و فایل‌ها
 

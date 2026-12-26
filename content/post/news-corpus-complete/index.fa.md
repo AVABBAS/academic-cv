@@ -2,7 +2,7 @@
 title: "پانزده مقاله در داوری، یازده پیش‌چاپ عمومی، پانزده مجموعه‌دادهٔ آزاد"
 date: 2026-11-04
 authors:
-  - me
+- me-fa
 summary: "برنامهٔ روان‌شناسی ماشین حالا پانزده مقاله در داوری مجله‌های بین‌المللی و یک کارگاه دارد، یازده پیش‌چاپ عمومی، و همهٔ مواد هر پانزده مطالعه در GitHub، Hugging Face و OSF آزاد است."
 tags: ["News", "Machine Psychology", "Open Science"]
 image:
@@ -18,6 +18,6 @@ image:
 
 **نکته‌های اصلی**
 
-- [مقاله‌ها](/academic-cv/publications/): هر پانزده اثر با وضعیت مجله‌ای
+- [مقاله‌ها](/academic-cv/fa/publications/): هر پانزده اثر با وضعیت مجله‌ای
 - [GitHub](https://github.com/AVABBAS): پانزده مخزن مطالعه با مواد آزاد
 - [Hugging Face](https://huggingface.co/avabbas): پانزده مجموعه‌داده، چهار مجموعه، یک صفحهٔ معرفی

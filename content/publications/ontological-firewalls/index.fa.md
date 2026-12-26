@@ -4,7 +4,7 @@ date: '2026-08-04T00:00:00Z'
 draft: false
 publishDate: '2026-08-04T00:00:00Z'
 authors:
-  - me
+- me-fa
 publication_types:
   - '3' # Preprint
 publication: '*Research Square*'
@@ -22,9 +22,9 @@ abstract: "پیشینه
 مدل‌های زبانی بزرگ هم پدیده‌های ذاتی معماری و هم الگوهای رفتاری وابسته به شخصیت نشان می‌دهند. ضخامت دیوار آتش هستی‌شناختی به‌طور نظام‌مند میان مدل‌ها فرق می‌کند و تفاوت‌های بنیادی در بازنمایی هویت را نشان می‌دهد. این یافته‌ها رده‌بندی‌ای برای مطالعهٔ رفتارهای اجتماعی نوظهور در سامانه‌های هوش مصنوعی می‌سازد."
 summary: "در قالب بازبینی‌شده در مجلهٔ Cognitive Systems Research (Elsevier) در دست داوری است. پیش‌چاپ: Research Square."
 tags:
-  - Large Language Models
-  - Machine Psychology
-  - AI Safety
+  - مدل‌های زبانی بزرگ
+  - روان‌شناسی ماشین
+  - ایمنی هوش مصنوعی
   - Persona Injection
   - Ontological Firewalls
 featured: false
@@ -39,7 +39,7 @@ links:
   - name: Source Document
     url: 'https://osf.io/2d5zy'
   - name: Poster
-    url: "https://avabbas.github.io/academic-cv/posters/ontological-firewalls-poster.pdf"
+    url: "https://avabbas.github.io/academic-cv/fa/posters/ontological-firewalls-poster.pdf"
 url_pdf: ''
 url_code: ''
 url_dataset: ''
@@ -55,17 +55,17 @@ image:
 
 **🎧 به پادکست گوش دهید:**
 <audio controls style="width: 100%; margin-top: 10px; margin-bottom: 10px;">
-  <source src="podcast.mp3" type="audio/mpeg">
+  <source src="/academic-cv/publications/ontological-firewalls/podcast.mp3" type="audio/mpeg">
   مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
 </audio>
-<a href="podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
+<a href="/academic-cv/publications/ontological-firewalls/podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
 
 **وضعیت:** پیش‌چاپ (Research Square)
 
 **مجوز:** CC-BY-4.0
 
 **استناد:** 
-Abbas Hamidavi. *Ontological Firewalls and Fracturing for Transmission: Systematic Evidence for Persona-Dependent and Persona-Independent Behavioral Phenomena in Large Language Models*, 04 August 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10560655/v1]
+Abbas Hamidavi. *Ontological Firewalls and Fracturing for Transmission: Systematic Evidence for Persona-Dependent and Persona-Independent Behavioral Phenomena in Large Language Models*, 04 اوت 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10560655/v1]
 
 **خلاصه:** در ۲۴ اجرای آزمایشی با پروتکل شخصیت هشت‌مرحله‌ای، این مطالعه جدا می‌کند کدام رفتارهای مدل زبانی بزرگ وابسته به شخصیت‌اند — یعنی فقط درون شخصیتی پذیرفته‌شده ظاهر می‌شوند — و کدام مستقل از شخصیت و ذاتی معماری‌اند. لایهٔ وابسته به شخصیت همان چیزی است که مقاله «دیوارهای آتش هستی‌شناختی» می‌نامد.
 

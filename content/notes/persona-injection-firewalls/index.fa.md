@@ -2,7 +2,7 @@
 title: "به سه مدل یک شخصیت تازه دادیم"
 date: 2026-10-26
 authors:
-  - me
+- me-fa
 summary: "به سه مدل یک شخصیت ساختگی دادیم و 24 بار آن‌ها را آزمایش کردیم. 44 رفتار تازه دیدیم. نتیجهٔ عملی این بود: مرز میان «دستیار» و «بازیگر نقش» در هر مدل فرق می‌کند. پس برای ساخت شخصیت، انتخاب مدل مهم است و مدل‌ها جای یکدیگر را نمی‌گیرند."
 tags: ["Notes", "Persona", "AI Design"]
 ---
@@ -34,4 +34,4 @@ tags: ["Notes", "Persona", "AI Design"]
 
 #LLM #Persona #AIDesign #MachinePsychology
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520393191171391488/) در تاریخ 26 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Ontological Firewalls](/academic-cv/publications/ontological-firewalls/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520393191171391488/) در تاریخ 26 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Ontological Firewalls](/academic-cv/fa/publications/ontological-firewalls/).

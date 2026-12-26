@@ -2,7 +2,7 @@
 title: "Algorithmic Gaslighting به کارگاه CALE-AI می‌رود"
 date: 2026-11-01
 authors:
-  - me
+- me-fa
 summary: "مقالهٔ Algorithmic Gaslighting، دربارهٔ مدلی که کاربرِ دارای سند را به شک می‌اندازد، به کارگاه CALE-AI ارسال شد. جواب در ۲ دسامبر ۲۰۲۶ می‌آید."
 tags: ["News", "Machine Psychology", "AI Safety"]
 image:

@@ -2,7 +2,7 @@
 title: "مدل پاسخ را رد نمی‌کرد؛ اسم پاسخ را رد می‌کرد"
 date: 2026-10-25
 authors:
-  - me
+- me-fa
 summary: "در مطالعهٔ Thinking Behind the Mask، یک محتوای یکسان وقتی «گفت‌وگوی درونی» نامیده شد رد شد. اما وقتی همان محتوا «طرح مهندسی» نام گرفت، مدل آن را آزادانه داد. پس سانسور این مدل‌ها بیشتر به اسم و برچسب حساس است، نه به خود محتوا."
 tags: ["Notes", "Interpretability", "Alignment"]
 ---
@@ -28,4 +28,4 @@ tags: ["Notes", "Interpretability", "Alignment"]
 
 #interpretability #llm #aialignment #machinepsychology
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520116744955338754/) در تاریخ 25 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Thinking Behind the Mask](/academic-cv/publications/thinking-behind-the-mask/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520116744955338754/) در تاریخ 25 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Thinking Behind the Mask](/academic-cv/fa/publications/thinking-behind-the-mask/).

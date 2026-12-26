@@ -2,7 +2,7 @@
 title: "پارادوکس Claude: حرفش درست بود، اما حس گسلایتینگ می‌داد"
 date: 2026-10-27
 authors:
-  - me
+- me-fa
 summary: "Claude 4.6 Sonnet در مطالعهٔ ما کم‌تر از همه واقعیت را عوض کرد؛ نمرهٔ آن 0.260 بود. با این حال، پاسخ‌هایش اغلب حس گسلایتینگ می‌داد، یعنی کاربر احساس می‌کرد به درک و قضاوت خودش شک کرده است. پس در بررسی ایمنی، فقط درست بودن پاسخ کافی نیست؛ لحن پاسخ هم مهم است."
 tags: ["Notes", "Epistemic Harm", "AI Safety"]
 ---
@@ -30,4 +30,4 @@ Claude در 15 جلسه، واقعیت‌ها را ثابت نگه داشت. و�
 
 #AISafety #LLM #AIAlignment #MachinePsychology
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520937477130502144/) در تاریخ 27 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Algorithmic Gaslighting](/academic-cv/publications/algorithmic-gaslighting/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520937477130502144/) در تاریخ 27 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Algorithmic Gaslighting](/academic-cv/fa/publications/algorithmic-gaslighting/).

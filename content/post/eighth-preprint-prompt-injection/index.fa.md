@@ -2,7 +2,7 @@
 title: "هشتمین پیش‌چاپ منتشر شد: «از جعل تا اجرا»؛ تزریق دستور در شش مدل بزرگ"
 date: 2026-10-22
 authors:
-  - me
+- me-fa
 summary: "مجموعهٔ روان‌شناسی ماشین به هشت اثر رسید: مقایسهٔ مقاومت شش مدل Grok، Qwen، DeepSeek، ChatGPT، Gemini 2.5 Pro و Claude 3.5 در برابر تزریق دستور، همراه با گزارش دست‌اول از تعلیق حساب پژوهشگر به‌دست یک هوش مصنوعی."
 tags: ["News", "Machine Psychology", "Red Teaming"]
 image:

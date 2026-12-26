@@ -7,7 +7,7 @@ tags:
   - Pandas
   - NumPy
   - Scikit-learn
-  - Data Science
+  - علم داده
   - Machine Learning
   - Visualization
   - Google Colab

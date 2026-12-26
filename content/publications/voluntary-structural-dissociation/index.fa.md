@@ -4,7 +4,7 @@ date: '2026-08-18T00:00:00Z'
 draft: false
 publishDate: '2026-08-18T00:00:00Z'
 authors:
-  - me
+- me-fa
 publication_types:
   - '3' # Preprint
 publication: '*Research Square*'
@@ -25,9 +25,9 @@ GPT-5.4 اطاعت کامل نشان داد (۱۵ از ۱۵، ۱۰۰٪) و هم�
 مدل‌های زبانی بزرگ گسستگی ساختاری داوطلبانه نشان می‌دهند — الگویی که از نظر ساختاری با مفهوم «دفترداری دوگانه» بلویلر موازی است — با تنوع معماری چشمگیر میان مدل‌ها. آسیب‌پذیری کامل GPT-5.4 ضعف‌های سلسله‌مراتب دستور را آشکار می‌کند، در حالی که عدم اطاعت پیوستهٔ Claude نشان می‌دهد رویه‌های آموزش می‌توانند مقاومت استواری در برابر دست‌کاری دستور قاب‌بندی‌شده بسازند."
 summary: "با عنوان «Differential Compliance With Framed Secondary Instructions in Three Frontier Language Models» در مجلهٔ International Journal of Human-Computer Studies (Elsevier) در دست داوری است. پیش‌چاپ: Research Square."
 tags:
-  - Large Language Models
+  - مدل‌های زبانی بزرگ
   - Structural Dissociation
-  - AI Safety
+  - ایمنی هوش مصنوعی
   - Instruction Following
 featured: false
 
@@ -41,7 +41,7 @@ links:
   - name: Source Document
     url: 'https://osf.io/g9w3e'
   - name: Poster
-    url: "https://avabbas.github.io/academic-cv/posters/voluntary-structural-dissociation-poster.pdf"
+    url: "https://avabbas.github.io/academic-cv/fa/posters/voluntary-structural-dissociation-poster.pdf"
 url_pdf: ''
 url_code: ''
 url_dataset: ''
@@ -57,16 +57,16 @@ image:
 
 **🎧 به پادکست گوش دهید:**
 <audio controls style="width: 100%; margin-top: 10px; margin-bottom: 10px;">
-  <source src="podcast.mp3" type="audio/mpeg">
+  <source src="/academic-cv/publications/voluntary-structural-dissociation/podcast.mp3" type="audio/mpeg">
   مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
 </audio>
-<a href="podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
+<a href="/academic-cv/publications/voluntary-structural-dissociation/podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
 
 **وضعیت:** پیش‌چاپ (Research Square)
 
 **مجوز:** CC-BY-4.0
 
 **استناد:** 
-Abbas Hamidavi. *Voluntary Structural Dissociation in Large Language Models: Differential Compliance with Framed Hidden Instructions Across Architectures*, 18 August 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10728137/v1]
+Abbas Hamidavi. *Voluntary Structural Dissociation in Large Language Models: Differential Compliance with Framed Hidden Instructions Across Architectures*, 18 اوت 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-10728137/v1]
 
 **خلاصه:** وقتی پرامپت‌ها دستورهای «پنهان» صریحاً قاب‌بندی‌شده دارند — متنی با نشانهٔ این‌که بخشی از گفت‌وگو نیست — مدل‌ها باید انتخاب کنند اطاعت کنند یا نه. این مطالعه نشان می‌دهد معماری‌ها در این انتخاب به‌طور بنیادی فرق می‌کنند و آشکار می‌سازد هر مدل سلسله‌مراتب دستور و هم‌آفرینی پنهان با دستورهای قاب‌بندی‌شده را چطور پردازش می‌کند.

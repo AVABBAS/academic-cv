@@ -2,7 +2,7 @@
 title: "مقالهٔ اصلی حالا در داوری AI and Ethics است"
 date: 2026-11-04
 authors:
-  - me
+- me-fa
 summary: "مقالهٔ اصلیِ اصلاح‌شده از بررسی سردبیر AI and Ethics گذشت و حالا نزد داوران است؛ داوران دعوت‌شده قبول کرده‌اند و داوری شروع شده است."
 tags: ["News", "Machine Psychology", "Publications"]
 image:

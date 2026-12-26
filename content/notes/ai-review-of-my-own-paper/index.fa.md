@@ -2,7 +2,7 @@
 title: "گذاشتم یک هوش مصنوعی مقاله‌ام را نقد کند و همهٔ ایرادها را منتشر کردم"
 date: 2026-10-24
 authors:
-  - me
+- me-fa
 summary: "یک هوش مصنوعی مقالهٔ اصلی من را کامل بررسی کرد. من نقد 35 صفحه‌ای آن را بدون هیچ تغییری منتشر کردم؛ حتی بخش‌هایی که ضعف‌های مقاله را نشان می‌داد. چون مقاله‌ای که روشن می‌گوید چه چیزی را ثابت نمی‌کند، قابل اعتمادتر است."
 tags: ["Notes", "Open Science", "Flagship"]
 ---
@@ -28,4 +28,4 @@ Synthetic Personality Review مقالهٔ «Ten Novel Phenomena in Machine Psych
 
 #OpenScience #AIEthics #LLM #Reproducibility
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7519721970213728257/) در تاریخ 24 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/publications/machine-psychology/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7519721970213728257/) در تاریخ 24 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/fa/publications/machine-psychology/).

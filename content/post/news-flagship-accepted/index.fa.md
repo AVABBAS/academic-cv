@@ -2,7 +2,7 @@
 title: "مقالهٔ اصلی در AI and Ethics پذیرفته شد"
 date: 2026-12-21
 authors:
-  - me
+- me-fa
 summary: "مقالهٔ اصلی برنامه، Identity-Reactive Conversational Behaviors in Large Language Models، در مجلهٔ AI and Ethics (Springer Nature) پذیرفته شده و در حال انتشار است."
 tags: ["News", "Machine Psychology", "Publications"]
 ---

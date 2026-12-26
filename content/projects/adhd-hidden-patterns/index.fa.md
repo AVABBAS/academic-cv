@@ -6,8 +6,8 @@ summary: "در این پروژه از داده‌های پیمایش ملی سل
 tags:
   - Data Analysis
   - Python
-  - Healthcare
-  - Statistical Analysis
+  - سلامت
+  - تحلیل آماری
   - Machine Learning
 show_date: false
 ---

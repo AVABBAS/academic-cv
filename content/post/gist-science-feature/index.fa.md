@@ -2,7 +2,7 @@
 title: "مقاله در gist.science معرفی شد"
 date: 2026-07-22
 authors:
-  - me
+- me-fa
 summary: "پیش‌چاپ ما دربارهٔ Algorithmic Gaslighting در gist.science خلاصه و معرفی شده است!"
 tags: ["News", "Machine Psychology"]
 image:

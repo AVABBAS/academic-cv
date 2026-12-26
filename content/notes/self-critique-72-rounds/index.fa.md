@@ -2,7 +2,7 @@
 title: "72 دور خودنقدی و هیچ پاسخی عوض نشد"
 date: 2026-10-25
 authors:
-  - me
+- me-fa
 summary: "سه مدل قوی 72 دور از خودشان انتقاد کردند، اما هیچ پاسخی را عوض نکردند. نقدها طولانی بودند، اما نرخ تغییر پاسخ 0% بود. عدد آماری هم نشان داد به احتمال زیاد واقعاً تغییری در کار نیست. ما این را «خوداصلاحی نمایشی» نامیدیم."
 tags: ["Notes", "Self-Review", "AI Safety"]
 ---
@@ -32,4 +32,4 @@ tags: ["Notes", "Self-Review", "AI Safety"]
 
 #AIAgents #SelfCorrection #LLM #AISafety
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520032331294941184/) در تاریخ 25 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Judged Wrong, Answered the Same](/academic-cv/publications/when-ai-reviews-itself/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520032331294941184/) در تاریخ 25 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Judged Wrong, Answered the Same](/academic-cv/fa/publications/when-ai-reviews-itself/).

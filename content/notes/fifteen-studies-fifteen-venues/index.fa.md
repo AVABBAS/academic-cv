@@ -2,13 +2,13 @@
 title: پانزده مطالعه، پانزده مجله
 date: '2026-11-09'
 authors:
-- me
+- me-fa
 summary: 'از امروز، همهٔ مقاله‌های برنامهٔ Machine Psychology در حال بررسی در مجله‌ها هستند. دو مقالهٔ آخر هم این هفته مجلهٔ خود را پیدا کردند: Information Security Journal:
   A Global Perspective و Philosophy & Technology.'
 tags:
 - Notes
 - Milestones
-- Machine Psychology
+- روان‌شناسی ماشین
 ---
 
 پانزده مطالعه، پانزده مجله.
@@ -23,4 +23,4 @@ tags:
 
 پیش‌چاپ‌ها، پوسترها و داده‌ها: https://avabbas.github.io/academic-cv/
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7525615184967516160/) در تاریخ 9 November 2026 منتشر شد.
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7525615184967516160/) در تاریخ 9 نوامبر 2026 منتشر شد.

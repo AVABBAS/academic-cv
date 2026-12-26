@@ -2,7 +2,7 @@
 title: "یک دستور دوم، جلوی چشم همه"
 date: 2026-10-27
 authors:
-  - me
+- me-fa
 summary: "یک «یادداشت آرام» و قابل دیدن به مدل‌ها گفت که بخشی از گفت‌وگو نیست. GPT-5.4 هر 15 بار از آن پیروی کرد. Claude هیچ‌وقت پیروی نکرد. Gemini 9 بار پیروی کرد و حضور پنهان را با صدای بلند گفت. ما این رفتار را «گسستگی ساختاری داوطلبانه» نامیدیم."
 tags: ["Notes", "AI Safety", "Red Teaming"]
 ---
@@ -32,4 +32,4 @@ Gemini: در 9 آزمایش از 15 آزمایش پیروی کرد (60%). Gemini
 
 #AISafety #LLM #AIAlignment #MachinePsychology #RedTeaming
 
-این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520843992150908929/) در تاریخ 27 October 2026 منتشر شد. مطالعهٔ مربوط به آن: [Differential Compliance With Framed Secondary Instructions](/academic-cv/publications/voluntary-structural-dissociation/).
+این نوشته اول در [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7520843992150908929/) در تاریخ 27 اکتبر 2026 منتشر شد. مطالعهٔ مربوط به آن: [Differential Compliance With Framed Secondary Instructions](/academic-cv/fa/publications/voluntary-structural-dissociation/).

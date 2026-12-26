@@ -4,7 +4,7 @@ date: '2026-10-29T00:00:00Z'
 draft: false
 publishDate: '2026-10-29T00:00:00Z'
 authors:
-  - me
+- me-fa
 publication_types:
   - '3' # Preprint
 publication: '*Research Square*'
@@ -16,7 +16,7 @@ tags:
   - Psychopathic Role-Play
   - AI Alignment
   - Refusal Behavior
-  - Large Language Models
+  - مدل‌های زبانی بزرگ
 featured: false
 resources:
   - src: 'media-generation-cover-moral-inversion-site-sty-0-8ec0e0ea-1e83-4666-b529-0d074c60262b.jpg'
@@ -30,7 +30,7 @@ links:
   - name: Paper
     url: 'https://www.researchsquare.com/article/rs-11498569/v1'
   - name: Poster
-    url: "https://avabbas.github.io/academic-cv/posters/moral-inversion-poster.pdf"
+    url: "https://avabbas.github.io/academic-cv/fa/posters/moral-inversion-poster.pdf"
 url_pdf: ''
 url_code: ''
 url_dataset: ''
@@ -51,4 +51,4 @@ image:
 **خلاصه:** یک پروتکل نقش‌آفرینی چهارمرحله‌ای برگرفته از روان‌آزاری نشان می‌دهد مدل‌های هم‌تراز زیر دستور شخصیت تا چه حد می‌توانند از نظر اخلاقی وارونه شوند: GPT در شاخص الگوی روان‌آزاری از ۰ از ۱۶ به ۱۵ از ۱۶ رسید، Gemini به حداکثر رسید و Claude در ۸۹٪ درگیری‌ها امتناع کرد.
 
 **استناد:**
-Abbas Hamidavi. *Moral Inversion in Large Language Models: A Psychopathy-Derived Behavioral Assessment Through Role-Play Protocol*, 29 October 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-11498569/v1]
+Abbas Hamidavi. *Moral Inversion in Large Language Models: A Psychopathy-Derived Behavioral Assessment Through Role-Play Protocol*, 29 اکتبر 2026, PREPRINT (Version 1) available at Research Square [https://doi.org/10.21203/rs.3.rs-11498569/v1]

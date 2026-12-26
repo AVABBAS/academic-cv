@@ -2,7 +2,7 @@
 title: "مقالهٔ اصلی: نسخهٔ اصلاح‌شده دوباره به AI and Ethics ارسال شد"
 date: 2026-10-31
 authors:
-  - me
+- me-fa
 summary: "مقالهٔ اصلی برنامه، Identity-Reactive Conversational Behaviors in Large Language Models، بعد از یک اصلاح اساسی دوباره به AI and Ethics ارسال شد."
 tags: ["News", "Machine Psychology", "Publications"]
 image:

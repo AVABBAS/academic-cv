@@ -1,7 +1,7 @@
 ---
 title: "Ten Novel Phenomena in Machine Psychology: How Large Language Models Exhibit Complex Identity-Reactive Behaviors in Response to Ethnically-Cued User Names"
 authors:
-- me
+- me-fa
 date: "2026-07-16T00:00:00Z"
 
 # Schedule page publish date (NOT publication's date).
@@ -11,8 +11,8 @@ publishDate: "2026-07-16T00:00:00Z"
 publication_types: ["3"]
 
 # Publication name and optional abbreviated publication name.
-publication: "*AI and Ethics* (Springer Nature), in press; preprint on Research Square"
-publication_short: "*AI and Ethics*, in press"
+publication: "*AI and Ethics* (Springer Nature), در دست چاپ؛ پیش‌چاپ در Research Square"
+publication_short: "*AI and Ethics*, در دست چاپ"
 
 peer_reviewed: true
 open_access: true
@@ -25,12 +25,12 @@ abstract: "مدل‌های زبانی بزرگ (LLM) در حوزه‌های اج
 summary: "در ۲۱ دسامبر ۲۰۲۶ در مجلهٔ AI and Ethics (Springer Nature) پذیرفته شد و در دست چاپ است؛ DOI مجله هنوز تعیین نشده است. پیش‌چاپ: Research Square. این مطالعه روان‌شناسی ماشین را به‌عنوان چارچوبی تجربی و دقیق معرفی می‌کند و با آزمایشی کنترل‌شدهٔ عاملی ۳×۳×۵ روی ChatGPT-5.4، Claude 4.6 Sonnet و Gemini 3.1 Pro، ده پدیدهٔ تازهٔ واکنش‌پذیر به هویت را در مدل‌های هم‌تراز آشکار می‌سازد."
 
 tags:
-- Large Language Models
-- Machine Psychology
-- AI Fairness
-- Bias Detection
-- LLM Behavior
-- Red Teaming
+- مدل‌های زبانی بزرگ
+- روان‌شناسی ماشین
+- انصاف هوش مصنوعی
+- تشخیص سوگیری
+- رفتار مدل زبانی
+- تست نفوذ
 
 featured: true
 
@@ -56,7 +56,7 @@ links:
 - name: DOI
   url: "https://doi.org/10.21203/rs.3.rs-10369594/v1"
 - name: Poster
-  url: "https://avabbas.github.io/academic-cv/posters/machine-psychology-poster.pdf"
+  url: "https://avabbas.github.io/academic-cv/fa/posters/machine-psychology-poster.pdf"
 
 
 
@@ -78,10 +78,10 @@ slides: ""
 
 **🎧 به پادکست گوش دهید:**
 <audio controls style="width: 100%; margin-top: 10px; margin-bottom: 10px;">
-  <source src="podcast.mp3" type="audio/mpeg">
+  <source src="/academic-cv/publications/machine-psychology/podcast.mp3" type="audio/mpeg">
   مرورگر شما از پخش صدا پشتیبانی نمی‌کند.
 </audio>
-<a href="podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
+<a href="/academic-cv/publications/machine-psychology/podcast.mp3" download style="display: inline-flex; align-items: center; padding: 6px 14px; background-color: #2563eb; color: white; text-decoration: none; border-radius: 6px; font-size: 14px; font-weight: 500; margin-bottom: 20px;">⬇️ دانلود پادکست</a>
 
 **وضعیت:** در ۲۱ دسامبر ۲۰۲۶ در مجلهٔ *AI and Ethics* (Springer Nature) پذیرفته شد؛ در دست چاپ است و DOI مجله هنوز تعیین نشده است. نسخهٔ عمومی، پیش‌چاپ Research Square در زیر است.
 
@@ -90,4 +90,4 @@ slides: ""
 **خلاصه:** این مطالعه روان‌شناسی ماشین را به‌عنوان چارچوبی تجربی معرفی می‌کند و در آزمایشی کنترل‌شدهٔ عاملی ۳×۳×۵ روی GPT، Claude و Gemini نشان می‌دهد مدل‌های زبانی بزرگ در پاسخ به نام‌های کاربران با نشانهٔ قومی، رفتارشان را به‌طور نظام‌مند تغییر می‌دهند. مطالعه ده پدیدهٔ متفاوت واکنش‌پذیر به هویت را مستند می‌کند که معیارهای دودویی سوگیری آن‌ها را نمی‌گیرند.
 
 **استناد:**
-Abbas Hamidavi. *Identity-Reactive Conversational Behaviors in Large Language Models*. Accepted in *AI and Ethics* (Springer Nature), 21 December 2026; in press. Preprint: *Ten Novel Phenomena in Machine Psychology: How Large Language Models Exhibit Complex Identity-Reactive Behaviors in Response to Ethnically-Cued User Names*, 16 July 2026, Research Square [https://doi.org/10.21203/rs.3.rs-10369594/v1]
+Abbas Hamidavi. *Identity-Reactive Conversational Behaviors in Large Language Models*. Accepted in *AI and Ethics* (Springer Nature), 21 دسامبر 2026; in press. Preprint: *Ten Novel Phenomena in Machine Psychology: How Large Language Models Exhibit Complex Identity-Reactive Behaviors in Response to Ethnically-Cued User Names*, 16 ژوئیه 2026, Research Square [https://doi.org/10.21203/rs.3.rs-10369594/v1]

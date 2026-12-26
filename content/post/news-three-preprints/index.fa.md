@@ -7,7 +7,7 @@ image:
   filename: featured.png
   caption: "حالا چهارده پیش‌چاپ عمومی است"
 authors:
-  - me
+- me-fa
 tags:
   - Preprints
   - Open Science
