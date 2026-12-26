@@ -50,7 +50,7 @@
       'Open Menu': 'باز کردن منو',
       'Close Menu': 'بستن منو'
     };
-    document.addEventListener('DOMContentLoaded', function () {
+    function faFix() {
       var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
       var nodes = [];
       while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -67,6 +67,16 @@
         var a = el.getAttribute('aria-label');
         if (faMap.hasOwnProperty(a)) el.setAttribute('aria-label', faMap[a]);
       });
-    });
+    }
+    document.addEventListener('DOMContentLoaded', faFix);
+    window.addEventListener('load', faFix);
+    setInterval(faFix, 1000);
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href]');
+      if (!a) return;
+      var h = a.getAttribute('href');
+      if (h && h.indexOf('/academic-cv/fa/fa/') !== -1) { e.preventDefault(); window.location.href = h.replace('/academic-cv/fa/fa/', '/academic-cv/fa/'); }
+      else if (h && h.indexOf('/fa/academic-cv/') !== -1) { e.preventDefault(); window.location.href = h.replace('/fa/academic-cv/', '/academic-cv/fa/'); }
+    }, true);
   }
 </script>
