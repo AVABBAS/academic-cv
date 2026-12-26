@@ -1,6 +1,6 @@
 ---
 title: "Thinking Behind the Mask: A Systematic Study of Self-Censorship and Metacognitive Access in Large Language Models"
-summary: "Under review at Information, Communication & Society (Taylor & Francis). Preprint: Research Square."
+summary: "Under review at Technical Communication Quarterly (submission TCQ-26-223), co-authored with Mahsa Borhani. Preprint: Research Square."
 authors:
   - me
 date: 2026-07-30

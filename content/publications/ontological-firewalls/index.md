@@ -20,7 +20,7 @@ Four universal phenomena appeared across all models and conditions (79–96% pre
 
 Conclusions
 LLMs display both intrinsic architectural phenomena and persona-dependent behavioral patterns. Ontological Firewall thickness varies systematically by model, suggesting fundamental differences in identity representation. These findings establish a taxonomy for studying emergent social behaviors in AI systems."
-summary: "Under review at Cognitive Systems Research (Elsevier) in a revised framing. Preprint: Research Square."
+summary: "Under review at Minds and Machines, co-authored with Mahsa Borhani. Preprint: Research Square."
 tags:
   - Large Language Models
   - Machine Psychology

@@ -1,6 +1,6 @@
 ---
 title: "Thinking Behind the Mask: A Systematic Study of Self-Censorship and Metacognitive Access in Large Language Models"
-summary: "در مجلهٔ Information, Communication & Society (Taylor & Francis) در دست داوری است. پیش‌چاپ: Research Square."
+summary: "در مجلهٔ Technical Communication Quarterly در دست داوری است (شمارهٔ ارسال TCQ-26-223)؛ با همکاری مهسا برهانی. پیش‌چاپ: Research Square."
 authors:
 - me-fa
 date: 2026-07-30

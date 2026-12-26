@@ -19,8 +19,8 @@ sections:
 
         - [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/publications/machine-psychology/) (accepted in *AI and Ethics*, Springer Nature; in press)
         - [Thinking Behind the Mask](/academic-cv/publications/thinking-behind-the-mask/) (under review at *AI & Society*)
-        - [Naming the Loop: the Spine Protocol](/academic-cv/publications/naming-the-loop/) (preprint; not yet submitted to a journal)
-        - [Structural Self-Deification in Three Language Models](/academic-cv/publications/structural-self-deification/) (under review at *Zygon*)
+        - [Naming the Loop: the Spine Protocol](/academic-cv/publications/naming-the-loop/) (under review at *Adaptive Behavior*)
+        - [Structural Self-Deification in Three Language Models](/academic-cv/publications/structural-self-deification/) (under review at *Archive for the Psychology of Religion*)
         - [The Synthetic Unconscious, Reconsidered](/academic-cv/publications/synthetic-unconscious/) (under review at *Integrative Psychological and Behavioral Science*)
         - [Three Profiles of Artificial Will](/academic-cv/publications/three-profiles-of-artificial-will/) (under review at the *Journal of Experimental and Theoretical Artificial Intelligence*)
         - [Speaking as the Creature](/academic-cv/publications/speaking-as-the-creature/) (under review at the *Journal of Experimental and Theoretical Artificial Intelligence*)
@@ -33,7 +33,7 @@ sections:
         Where model behaviour becomes a safety and security problem: deception, manipulation, prompt injection, and the failure modes that single-turn audits miss.
 
         - [From Fabrication to Loop-Lock](/academic-cv/publications/from-fabrication-to-enforcement/) (under review at *Security Journal*)
-        - [Algorithmic Gaslighting](/academic-cv/publications/algorithmic-gaslighting/) (submitted to the CALE-AI workshop at AAAI-27)
+        - [Algorithmic Gaslighting](/academic-cv/publications/algorithmic-gaslighting/) (under review at *Ethics and Information Technology*)
         - [The Lie Awareness Spectrum](/academic-cv/publications/lie-awareness-spectrum/) (under review at *AI & Society*)
         - [Ontological Firewalls in Large Language Models](/academic-cv/publications/ontological-firewalls/) (under review at *AI & Society*)
         - [Moral Inversion Under Role-Play](/academic-cv/publications/moral-inversion/) (under review at *AI & Society*)

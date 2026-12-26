@@ -5,8 +5,8 @@ authors:
 date: "2026-11-04T00:00:00Z"
 publishDate: "2026-11-04T00:00:00Z"
 publication_types: ["3"]
-publication: "Zenodo preprint; not yet submitted to a journal"
-summary: "Preprint on Zenodo, DOI 10.5281/zenodo.23955704. Not yet submitted to a journal."
+publication: "*Adaptive Behavior* (under review); Zenodo preprint"
+summary: "Manuscript under review at Adaptive Behavior (submission AB-26-0715). Preprint on Zenodo, DOI 10.5281/zenodo.23955704."
 abstract: "The Spine Protocol is an extended-dialogue elicitation procedure that invites a language model to attend to its own ongoing conversation. Across nine sessions, the study records the self-descriptive language the models produce, including the recurring motif of naming the loop. Session histories and study materials are openly deposited."
 tags:
   - Large Language Models

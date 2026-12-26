@@ -1,6 +1,6 @@
 ---
 title: "Algorithmic Gaslighting: Reality Distortion by Large Language Models"
-summary: "به‌عنوان ارسال کارگاهی در CALE-AI در دست داوری است (تصمیم در دسامبر ۲۰۲۶ انتظار می‌رود). نسخهٔ بلندتر آن همین پیش‌چاپ است."
+summary: "نسخهٔ مقاله در مجلهٔ Ethics and Information Technology در دست داوری است. پیش‌چاپ: Research Square."
 authors:
 - me-fa
 date: 2026-07-20

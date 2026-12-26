@@ -21,7 +21,7 @@ hugoblox:
     # Short tagline displayed on your site
     tagline: "Independent Researcher in Machine Psychology and AI Safety"
     # Site meta description for search engines and social sharing
-    description: "Abbas Hamidavi, independent researcher in Machine Psychology and AI safety. Fifteen works with DOI preprints: one accepted in AI and Ethics (Springer Nature) and in press, thirteen in journal process, one not yet submitted. Behavioural experiments on large language models with open data and code."
+    description: "Abbas Hamidavi, independent researcher in Machine Psychology and AI safety. Fifteen works with DOI preprints: one accepted in AI and Ethics (Springer Nature) and in press, fourteen in journal process, none unsubmitted. Behavioural experiments on large language models with open data and code."
     # Social accounts (used for meta tags like Twitter Cards)
     social:
       telegram: "@av_abbas" # Twitter/X handle for Twitter Cards (without @)

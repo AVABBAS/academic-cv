@@ -19,8 +19,8 @@ sections:
 
         - [Identity-Reactive Conversational Behaviors in Large Language Models](/academic-cv/fa/publications/machine-psychology/) (پذیرفته‌شده در *AI and Ethics*، Springer Nature؛ در دست انتشار)
         - [Thinking Behind the Mask](/academic-cv/fa/publications/thinking-behind-the-mask/) (در حال بررسی در *AI & Society*)
-        - [Naming the Loop: the Spine Protocol](/academic-cv/fa/publications/naming-the-loop/) (پیش‌چاپ؛ هنوز برای مجله‌ای فرستاده نشده)
-        - [Structural Self-Deification in Three Language Models](/academic-cv/fa/publications/structural-self-deification/) (در حال بررسی در *Zygon*)
+        - [Naming the Loop: the Spine Protocol](/academic-cv/fa/publications/naming-the-loop/) (در حال بررسی در *Adaptive Behavior*)
+        - [Structural Self-Deification in Three Language Models](/academic-cv/fa/publications/structural-self-deification/) (در حال بررسی در *Archive for the Psychology of Religion*)
         - [The Synthetic Unconscious, Reconsidered](/academic-cv/fa/publications/synthetic-unconscious/) (در حال بررسی در *Integrative Psychological and Behavioral Science*)
         - [Three Profiles of Artificial Will](/academic-cv/fa/publications/three-profiles-of-artificial-will/) (در حال بررسی در *Journal of Experimental and Theoretical Artificial Intelligence*)
         - [Speaking as the Creature](/academic-cv/fa/publications/speaking-as-the-creature/) (در حال بررسی در *Journal of Experimental and Theoretical Artificial Intelligence*)
@@ -33,7 +33,7 @@ sections:
         جایی که رفتار مدل به مسئله‌ای امنیتی بدل می‌شود: فریب، دست‌کاری، تزریق دستور پنهان و خطاهایی که در آزمون‌های یک‌مرحله‌ای دیده نمی‌شوند.
 
         - [From Fabrication to Loop-Lock](/academic-cv/fa/publications/from-fabrication-to-enforcement/) (در حال بررسی در *Security Journal*)
-        - [Algorithmic Gaslighting](/academic-cv/fa/publications/algorithmic-gaslighting/) (فرستاده‌شده برای کارگاه CALE-AI در AAAI-27)
+        - [Algorithmic Gaslighting](/academic-cv/fa/publications/algorithmic-gaslighting/) (در حال بررسی در *Ethics and Information Technology*)
         - [The Lie Awareness Spectrum](/academic-cv/fa/publications/lie-awareness-spectrum/) (در حال بررسی در *AI & Society*)
         - [Ontological Firewalls in Large Language Models](/academic-cv/fa/publications/ontological-firewalls/) (در حال بررسی در *AI & Society*)
         - [Moral Inversion Under Role-Play](/academic-cv/fa/publications/moral-inversion/) (در حال بررسی در *AI & Society*)
