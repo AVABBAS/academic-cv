@@ -1,5 +1,5 @@
 ---
-title: 'سوابق'
+title: 'تجربه و تحصیلات'
 date: 2023-10-24
 type: landing
 
@@ -20,7 +20,7 @@ sections:
       is_education_first: false
   - block: resume-awards
     content:
-      title: افتخارات
+      title: جایزه‌ها و افتخارها
       username: me
   - block: resume-languages
     content:
