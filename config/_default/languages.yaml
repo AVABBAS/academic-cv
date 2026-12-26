@@ -21,13 +21,13 @@ fa:
         url: /
         weight: 10
       - name: مقالات
-        url: /#papers
+        url: '#papers'
         weight: 11
       - name: در یک نگاه
         url: at-a-glance/
         weight: 12
       - name: اخبار
-        url: /#news
+        url: '#news'
         weight: 13
       - name: تجربه
         url: experience/

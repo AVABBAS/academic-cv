@@ -6,4 +6,62 @@
   html[lang^="fa"] td, html[lang^="fa"] th, html[lang^="fa"] blockquote,
   html[lang^="fa"] figcaption { text-align: right; }
   html[lang^="fa"] pre, html[lang^="fa"] code { direction: ltr; text-align: left; }
+  html[lang^="fa"] a[href*="doi.org"], html[lang^="fa"] a[href*="orcid.org"] { direction: ltr; unicode-bidi: embed; }
 </style>
+<script>
+  if (document.documentElement.lang && document.documentElement.lang.indexOf('fa') === 0) {
+    var faMap = {
+      'Professional Summary': 'خلاصهٔ حرفه‌ای',
+      'Read more': 'ادامهٔ مطلب',
+      'Experience': 'تجربه',
+      'AUTHORS': 'نویسندگان',
+      'Languages:': 'زبان‌ها:',
+      'Machine Psychology Research Programme · Islamic Azad University, Mashhad, Iran': 'برنامهٔ پژوهشی روان‌شناسی ماشین · دانشگاه آزاد اسلامی، مشهد، ایران',
+      'This work is licensed under': 'این اثر تحت مجوز',
+      'Large Language Models': 'مدل‌های زبانی بزرگ',
+      'Machine Psychology': 'روان‌شناسی ماشین',
+      'News': 'خبرها',
+      'Preprints': 'پیش‌چاپ‌ها',
+      'Notes': 'یادداشت‌ها',
+      'Persian (native)': 'فارسی (زبان مادری)',
+      'English (professional working)': 'انگلیسی (کاری)',
+      'Arabic (elementary)': 'عربی (مقدماتی)',
+      'Machine Learning': 'یادگیری ماشین',
+      'Data Analysis': 'تحلیل داده',
+      'Prompt Engineering': 'مهندسی دستور',
+      'Research Design': 'طراحی پژوهش',
+      'Scientific Writing': 'نگارش علمی',
+      'Open Science': 'علم باز',
+      'Multi-Agent Deliberation': 'گفت‌وگوی چندعامله',
+      'AI Safety': 'ایمنی هوش مصنوعی',
+      'Alignment': 'هم‌راستایی',
+      'Open Data': 'دادهٔ باز',
+      'Research Infrastructure': 'زیرساخت پژوهشی',
+      'Persian Literature': 'ادبیات فارسی',
+      'Memoir': 'خاطره‌نویسی',
+      'Book': 'کتاب',
+      'Slides': 'اسلایدها',
+      '(under review)': '(در حال بررسی)',
+      '(he/him)': '',
+      'No results found': 'نتیجه‌ای پیدا نشد',
+      'Clear search': 'پاک کردن جستجو',
+      'Searching...': 'در حال جستجو…',
+      'All Results': 'همهٔ نتایج',
+      'Open Menu': 'باز کردن منو',
+      'Close Menu': 'بستن منو'
+    };
+    document.addEventListener('DOMContentLoaded', function () {
+      var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      var nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+      nodes.forEach(function (n) {
+        var t = n.nodeValue.trim();
+        if (faMap.hasOwnProperty(t)) n.nodeValue = n.nodeValue.replace(t, faMap[t]);
+      });
+      document.querySelectorAll('[aria-label]').forEach(function (el) {
+        var a = el.getAttribute('aria-label');
+        if (faMap.hasOwnProperty(a)) el.setAttribute('aria-label', faMap[a]);
+      });
+    });
+  }
+</script>
