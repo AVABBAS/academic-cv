@@ -5,18 +5,48 @@
 # Default language
 en:
   locale: en-us
-  # Uncomment for multi-lingual sites, and move English content into `en` sub-folder.
-  #contentDir: content/en
+  label: English
 
-# Uncomment the lines below to configure your website in a second language.
-#zh:
-#  locale: zh-Hans
-#  contentDir: content/zh
-#  title: Chinese website title...
-#  params:
-#    description: Site description in Chinese...
-#  menu:
-#    main:
-#      - name: 传
-#        url: '#about'
-#        weight: 1
+# Persian (Farsi) — user-selectable; English remains the default.
+fa:
+  locale: fa-IR
+  label: فارسی
+  direction: rtl
+  title: عباس حمیداوی
+  params:
+    description: عباس حمیداوی، پژوهشگر مستقل روان‌شناسی ماشین و ایمنی هوش مصنوعی. پانزده اثر با پیش‌چاپ و DOI؛ مقالهٔ شاخص در AI and Ethics (Springer Nature) پذیرفته شده و در دست انتشار است.
+  menu:
+    main:
+      - name: زندگی‌نامه
+        url: /
+        weight: 10
+      - name: مقالات
+        url: /#papers
+        weight: 11
+      - name: در یک نگاه
+        url: at-a-glance/
+        weight: 12
+      - name: اخبار
+        url: /#news
+        weight: 13
+      - name: تجربه
+        url: experience/
+        weight: 20
+      - name: پروژه‌ها
+        url: projects/
+        weight: 30
+      - name: موضوع‌ها
+        url: themes/
+        weight: 35
+      - name: کتاب
+        url: book/
+        weight: 40
+      - name: یادداشت‌ها
+        url: notes/
+        weight: 45
+      - name: علم باز
+        url: open-science/
+        weight: 50
+      - name: پوسترها
+        url: posters/
+        weight: 55
