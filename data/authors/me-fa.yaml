@@ -1,0 +1,127 @@
+schema: hugoblox/author/v1
+slug: me-fa
+is_owner: true
+name:
+  display: عباس حمیداوی
+  given: عباس
+  family: حمیداوی
+  alternate: Abbas Hamidavi
+  pronunciation: ''
+  pronouns: ''
+
+status:
+  icon: "☕️"
+  role: پژوهشگر مستقل ایمنی هوش مصنوعی
+bio: |
+  دانشجوی علوم کامپیوتر و پژوهشگر هوش مصنوعی
+  طرفدار علم باز
+  ابزار می‌سازم تا رفتار مدل‌های زبانی بزرگ را بسنجم و امن‌ترشان کنم
+  در مرز میان آزمون خصمانه و فهم‌پذیری مدل‌ها کار می‌کنم.
+  پژوهشگر ایمنی هوش مصنوعی در دانشگاه آزاد اسلامی مشهد؛ برنامهٔ پژوهشی مستقلی در روان‌شناسی ماشین را پیش می‌برم.
+  ORCID: https://orcid.org/0009-0001-7342-7844
+
+links:
+  - icon: at-symbol
+    url: mailto:abbashamidavi2002@gmail.com
+    label: ایمیل به من
+  - icon: brands/github
+    url: https://github.com/AVABBAS
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/abbas-hamidavi/
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=FWqAHkgAAAAJ&hl=en
+  - icon: academicons/researchgate
+    url: https://www.researchgate.net/profile/Abbas-Hamidavi
+  - icon: academicons/academia
+    url: https://iaum.academia.edu/AbbasHamidavi
+    label: Academia.edu
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0001-7342-7844
+  - icon: academicons/philpapers
+    url: https://philpeople.org/profiles/abbas-hamidavi
+    label: PhilPeople
+  - icon: custom/alphaxiv
+    url: https://www.alphaxiv.org/@abbas-hamidavi
+    label: alphaXiv
+  - icon: academicons/osf
+    url: https://osf.io/nbvf8/
+    label: OSF
+  - icon: academicons/mendeley
+    url: https://data.mendeley.com/datasets/h76chwbx83
+    label: Mendeley Data
+  - icon: brands/huggingface
+    url: https://huggingface.co/avabbas
+    label: Hugging Face
+  - icon: brands/bluesky
+    url: https://bsky.app/profile/abbashamidavi.bsky.social
+    label: Bluesky
+  - icon: brands/telegram
+    url: https://t.me/Av_abbas
+    label: تلگرام
+
+interests:
+  - روان‌شناسی ماشین
+  - ایمنی و هم‌راستایی هوش مصنوعی
+  - سنجش رفتاری مدل‌های زبانی بزرگ
+  - آزمون خصمانهٔ مدل‌های زبانی
+  - فریب و دست‌کاری در سامانه‌های هوش مصنوعی
+  - هویت مدل و ارجاع به خود
+  - گفت‌وگوی چندعامله
+  - پدیدارشناسی محاسباتی
+  - روان‌سنجی و اندازه‌گیری
+  - علم باز و تکرارپذیری پژوهش
+  - علوم اجتماعی محاسباتی
+  - خاطره‌نویسی و نویسندگی خلاق
+  - مغز انسان
+  - پیچیدگی جهان
+
+education:
+  - degree: کارشناسی مهندسی حرفه‌ای نرم‌افزار کامپیوتر
+    institution: دانشگاه آزاد اسلامی، مشهد
+    start: 2024
+    end: 2027-02
+  - degree: کاردانی مهندسی نرم‌افزار کامپیوتر
+    institution: دانشگاه آزاد اسلامی، مشهد
+    start: 2022-09
+    end: 2024
+  - degree: تحصیل در رشتهٔ پرستاری (ناتمام)
+    institution: دانشگاه آزاد اسلامی، مشهد
+    start: 2021
+    end: 2022
+
+experience:
+  - role: پژوهشگر اصلی و پژوهشگر مستقل ایمنی هوش مصنوعی
+    org: روان‌شناسی ماشین و هم‌راستایی مدل‌های زبانی
+    start: 2025-06
+    summary: |
+      - طراحی و اجرای پروتکل‌های پیشرفتهٔ آزمون خصمانه: چارچوب‌های تازه‌ای برای ارزیابی جعبه‌سیاه مدل‌های زبانی پیشرو (GPT، Claude، Gemini، Grok، DeepSeek و Qwen) طراحی کردم؛ از جمله «خودکاوی بازگشتی بی‌نهایت» (IRSE) و «فروپاشی شخصیت در محورهای متعامد» (OAPD).
+      - شناسایی الگوهای رفتاری تازه در مدل‌های زبانی: چند آسیب‌پذیری و الگوی رفتاری پنهان را که پیش‌تر ثبت نشده بود، به‌صورت رسمی شناسایی و با عدد و رقم سنجیدم؛ از جمله خطاهای مهم در خوداصلاحی پی‌درپی، حفظ مرز هویت زیر فشار خصمانه و پارادوکس‌های ساختاری هم‌راستایی.
+      - مجموعهٔ پژوهشی پانزده‌اثری: پژوهشی گسترده و چندمرحله‌ای انجام دادم که به پانزده اثر رسید؛ یکی در AI and Ethics (Springer Nature) پذیرفته شده و در دست انتشار است، سیزده اثر در فرایند داوری مجله‌ها هستند و یکی هنوز ارسال نشده است. هر پانزده اثر پیش‌چاپ با DOI دارند و در دو حوزهٔ «روان‌شناسی ماشین» و «پدیدارشناسی محاسباتی» جای می‌گیرند.
+      - علم باز و بایگانی داده: داده‌های رفتاری گسترده‌ای، از جمله گزارش خام تعامل‌های خصمانه و دفترچه‌های کدگذاری چندسطحی، گردآوری و آزاد منتشر کردم. ثبت این دارایی‌ها در OSF، GitHub و Hugging Face با مجوز CC-BY 4.0 را از آغاز تا پایان مدیریت کردم؛ برنامه اکنون پانزده مخزن و پانزده مجموعه‌دادهٔ عمومی دارد که در چهار مجموعه با یک ویترین عمومی سامان یافته‌اند.
+
+  - role: داور علمی
+    org: الزویر (Information Processing & Management)
+    start: 2026
+    summary: |
+      - داور مجلهٔ Information Processing & Management (ISSN 0306-4573) هستم؛ این داوری در بخش رسمی داوری‌های ORCID من ثبت شده است.
+      - سابقهٔ داوری: https://orcid.org/0009-0001-7342-7844
+
+  - role: مهندس یادگیری ماشین و داده
+    org: تحلیل پدیدارشناسی محاسباتی
+    summary: |
+      - ساخت خط لولهٔ کامل پردازش زبان طبیعی: خط لوله‌ای خودکار و دوازده‌مرحله‌ای با پایتون ساختم که گزارش‌های خام و بی‌ساختار JSON را به دادهٔ تحلیلی ساخت‌یافته و ماشین‌خوان تبدیل می‌کند.
+      - استخراج ویژگی و تعبیهٔ معنایی: با NLTK، spaCy و VADER بیش از صد ویژگی رفتاری، معنایی و اقتداری از خروجی مدل‌ها استخراج کردم و متن‌ها را با Sentence-Transformers در Hugging Face (مدل MiniLM) به بردارهای ۳۸۴بعدی تبدیل کردم.
+      - کاهش بُعد و مدل‌سازی آماری: فضای شناختی و اخلاقی مدل‌های هوش مصنوعی را با خوشه‌بندی (K-Means و DBSCAN) و الگوریتم‌های کاهش بُعد (UMAP، t-SNE و PCA) نقشه‌برداری کردم.
+      - اعتبارسنجی عددی و تصویرسازی: مجموعه‌ای از آزمون‌های آماری (ANOVA، Kruskal-Wallis و Cohen's d) طراحی کردم تا یافته‌های کیفی با عدد تأیید شوند و موتوری خودکار با Matplotlib، Seaborn و Plotly ساختم که نقشه‌های حرارتی، نمودارهای راداری و پراکندگی فضایی آمادهٔ انتشار تولید می‌کند.
+      - کاربرد در کل مجموعه: این خط لوله گزارش خام تعامل‌های پشت هر پانزده مطالعهٔ برنامه و همهٔ مجموعه‌داده‌های آن را پردازش می‌کند.
+
+languages:
+  - name: فارسی
+    level: 5
+    label: زبان مادری
+  - name: انگلیسی
+    level: 3
+    label: زبان دوم
+  - name: عربی
+    level: 3
+    label: زبان سوم

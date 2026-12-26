@@ -12,7 +12,7 @@ design:
 sections:
   - block: resume-experience
     content:
-      username: me
+      username: me-fa
     design:
       # Hugo date format
       date_format: 'January 2006'
@@ -21,9 +21,9 @@ sections:
   - block: resume-awards
     content:
       title: جایزه‌ها و افتخارها
-      username: me
+      username: me-fa
   - block: resume-languages
     content:
       title: زبان‌ها
-      username: me
+      username: me-fa
 ---
