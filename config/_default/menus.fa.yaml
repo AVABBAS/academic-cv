@@ -1,0 +1,34 @@
+main:
+  - name: زندگی‌نامه
+    url: /
+    weight: 10
+  - name: مقالات
+    url: /#papers
+    weight: 11
+  - name: در یک نگاه
+    url: at-a-glance/
+    weight: 12
+  - name: اخبار
+    url: /#news
+    weight: 13
+  - name: تجربه
+    url: experience/
+    weight: 20
+  - name: پروژه‌ها
+    url: projects/
+    weight: 30
+  - name: موضوع‌ها
+    url: themes/
+    weight: 35
+  - name: کتاب
+    url: courses/
+    weight: 40
+  - name: یادداشت‌ها
+    url: notes/
+    weight: 45
+  - name: علم باز
+    url: open-science/
+    weight: 50
+  - name: پوسترها
+    url: posters/
+    weight: 55
