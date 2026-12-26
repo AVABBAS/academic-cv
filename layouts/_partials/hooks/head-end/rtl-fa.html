@@ -58,6 +58,11 @@
         var t = n.nodeValue.trim();
         if (faMap.hasOwnProperty(t)) n.nodeValue = n.nodeValue.replace(t, faMap[t]);
       });
+      document.querySelectorAll('a[href]').forEach(function (a) {
+        var h = a.getAttribute('href');
+        if (h && h.indexOf('/fa/academic-cv/') !== -1) a.setAttribute('href', h.replace('/fa/academic-cv/', '/academic-cv/fa/'));
+        if (h && h.indexOf('/academic-cv/fa/fa/') !== -1) a.setAttribute('href', h.replace('/academic-cv/fa/fa/', '/academic-cv/fa/'));
+      });
       document.querySelectorAll('[aria-label]').forEach(function (el) {
         var a = el.getAttribute('aria-label');
         if (faMap.hasOwnProperty(a)) el.setAttribute('aria-label', faMap[a]);
